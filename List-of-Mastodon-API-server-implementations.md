@@ -35,3 +35,4 @@ The goal of the list is to provide a useful tool for Mastodon client developers 
 |[snac2](https://codeberg.org/grunfink/snac2)|C|[Codeberg](https://codeberg.org/grunfink/snac2)||
 |[Takahē](https://jointakahe.org/)|Python|[GitHub](https://github.com/jointakahe/takahe)||
 |[Toki](https://github.com/purifetchi/Toki)|C#|[GitHub](https://github.com/purifetchi/Toki)||
+|[Wildebeest](https://github.com/cloudflare/wildebeest)|TypeScript|[GitHub](https://github.com/cloudflare/wildebeest)||
