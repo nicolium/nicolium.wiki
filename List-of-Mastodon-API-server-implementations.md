@@ -7,3 +7,7 @@ The table lists projects implementing Mastodon client API, most importantly othe
 Software not including ActivityPub (e.g. an [ATProto client bridge](https://github.com/videah/SkyBridge)) can be added, as long as they somehow align with the Fediverse philosophy. Forks of Mastodon developed for a centralized platform like Gab Social or Truth Social, while providing a superset of (outdated) Mastodon API, do not belong here.
 
 The goal of the list is to provide a useful tool for Mastodon client developers like me, who want to provide broad, tested support for alternative implementations.
+
+|Name|Language|Source code|API documentation|
+|-|-|-|-|
+|[**Mastodon**](https://joinmastodon.org/)|Ruby|[GitHub](https://github.com/mastodon/mastodon)|[🔗](https://docs.joinmastodon.org/client/)|
