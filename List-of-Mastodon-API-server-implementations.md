@@ -8,7 +8,12 @@ Software not including ActivityPub (e.g. an [ATProto client bridge](https://gith
 
 The goal of the list is to provide a useful tool for Mastodon client developers like me, who want to provide broad, tested support for alternative implementations.
 
-|Name|Language|Source code|API documentation|
+|Name|Language|Source code|API docs|
 |-|-|-|-|
 |[**Mastodon**](https://joinmastodon.org/)|Ruby|[GitHub](https://github.com/mastodon/mastodon)|[🔗](https://docs.joinmastodon.org/client/)|
 |↳ [Kmyblue](https://github.com/kmycode/mastodon)|Ruby|[GitHub](https://github.com/kmycode/mastodon)|[🔗](https://github.com/kmycode/mastodon/wiki#kmyblue%E7%8B%AC%E8%87%AA%E5%AE%9F%E8%A3%85apifedibird%E4%BA%92%E6%8F%9B%E5%90%AB%E3%82%80)|
+|[Ditto](https://soapbox.pub/ditto/)|TypeScript|[GitLab](https://gitlab.com/soapbox-pub/ditto)|[🔗](https://docs.soapbox.pub/ditto/api)|
+|[Firefish](https://codeberg.org/firefish/firefish)|TypeScript|[Codeberg](https://codeberg.org/firefish/firefish)||
+|[Friendica](https://friendi.ca/)|PHP|[GitHub](https://github.com/friendica/friendica)|[🔗](https://github.com/friendica/friendica/blob/develop/doc/API-Mastodon.md)|
+|[GoToSocial](https://gotosocial.org/)|Go|[GitHub](https://github.com/superseriousbusiness/gotosocial)|[🔗](https://docs.gotosocial.org/en/latest/api/swagger/)|
+|[]()||||
