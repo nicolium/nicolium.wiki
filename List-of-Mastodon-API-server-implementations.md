@@ -1,0 +1,9 @@
+This table aims to provide a complete list of projects implementing (a subset or a superset of) [Mastodon REST API](https://docs.joinmastodon.org/client/intro/).
+
+## Criteria
+
+The table lists projects implementing Mastodon client API, most importantly other ActivityPub implementations, which aim to support Mastodon client apps. This includes plugins for other software, like Enable Mastodon Apps for WordPress, and forks of other MastoAPI servers, in case they provide notable changes compared to upstream.
+
+Software not including ActivityPub (e.g. an [ATProto client bridge](https://github.com/videah/SkyBridge)) can be added, as long as they somehow align with the Fediverse philosophy. Forks of Mastodon developed for a centralized platform like Gab Social or Truth Social, while providing a superset of (outdated) Mastodon API, do not belong here.
+
+The goal of the list is to provide a useful tool for Mastodon client developers like me, who want to provide broad, tested support for alternative implementations.
