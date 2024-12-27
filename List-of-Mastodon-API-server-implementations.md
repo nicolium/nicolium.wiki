@@ -4,9 +4,11 @@ This table aims to provide a complete list of projects implementing (a subset or
 
 The table lists projects implementing Mastodon client API, most importantly other ActivityPub implementations, which aim to support Mastodon client apps. This includes plugins for other software, like [Enable Mastodon Apps](https://wordpress.org/plugins/enable-mastodon-apps/) for WordPress, and forks of other MastoAPI servers, in case they provide notable changes to the API compared to upstream.
 
-Software not including ActivityPub (e.g. an [ATProto client bridge](https://github.com/videah/SkyBridge)) can be added, as long as they somehow align with the Fediverse philosophy. Forks of Mastodon developed for a centralized platform like Gab Social or Truth Social, while providing a superset of (outdated) Mastodon API, do not belong here.
+Software not including ActivityPub (e.g. an [ATProto client bridge](https://github.com/videah/SkyBridge)) can be added to the list, as long as they somehow align with the Fediverse philosophy. Forks of Mastodon developed for use by a centralized platform like Gab Social or Truth Social, while they provide a superset of (outdated) Mastodon API, do not belong here.
 
-The goal of the list is to provide a useful tool for Mastodon client developers like me, who want to provide broad, tested support for alternative implementations.
+The goal of the list is to be useful for Mastodon client developers like me, who want to provide broad, tested support for alternative implementations.
+
+## List
 
 |Name|Language|Source code|API docs|
 |-|-|-|-|
