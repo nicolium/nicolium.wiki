@@ -16,4 +16,5 @@ The goal of the list is to provide a useful tool for Mastodon client developers 
 |[Firefish](https://codeberg.org/firefish/firefish)|TypeScript|[Codeberg](https://codeberg.org/firefish/firefish)||
 |[Friendica](https://friendi.ca/)|PHP|[GitHub](https://github.com/friendica/friendica)|[🔗](https://github.com/friendica/friendica/blob/develop/doc/API-Mastodon.md)|
 |[GoToSocial](https://gotosocial.org/)|Go|[GitHub](https://github.com/superseriousbusiness/gotosocial)|[🔗](https://docs.gotosocial.org/en/latest/api/swagger/)|
-|[]()||||
+|[Iceshrimp](https://iceshrimp.dev/)|TypeScript|[Forgejo (self-hosted)](https://iceshrimp.dev/iceshrimp/iceshrimp)||
+|[Iceshrimp.NET](https://iceshrimp.net/)|C#|[Forgejo (self-hosted)](https://iceshrimp.dev/iceshrimp/iceshrimp.net)||
