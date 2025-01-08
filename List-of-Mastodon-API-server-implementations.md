@@ -18,6 +18,7 @@ The goal of the list is to be useful for Mastodon client developers like me, who
 |↳ [Hometown](https://github.com/hometown-fork/hometown)|Ruby|[GitHub](https://github.com/hometown-fork/hometown)||
 |↳ [Kmyblue](https://github.com/kmycode/mastodon)|Ruby|[GitHub](https://github.com/kmycode/mastodon)|[🔗](https://github.com/kmycode/mastodon/wiki#kmyblue%E7%8B%AC%E8%87%AA%E5%AE%9F%E8%A3%85apifedibird%E4%BA%92%E6%8F%9B%E5%90%AB%E3%82%80)|
 |[Ditto](https://soapbox.pub/ditto/)|TypeScript|[GitLab](https://gitlab.com/soapbox-pub/ditto)|[🔗](https://docs.soapbox.pub/ditto/api)|
+|[Emissary](https://emissary.dev/)|Go|[GitHub](https://github.com/EmissarySocial/emissary)|[🔗](https://github.com/EmissarySocial/emissary/blob/main/FEDERATION.md#mastodon-api)|
 |[Enable Mastodon Apps](https://wordpress.org/plugins/enable-mastodon-apps/) for WordPress|PHP|[GitHub](https://github.com/akirk/enable-mastodon-apps)|[🔗](https://github.com/akirk/enable-mastodon-apps?tab=readme-ov-file#mastodon-api-implementation)|
 |[Firefish](https://codeberg.org/firefish/firefish)|TypeScript|[Codeberg](https://codeberg.org/firefish/firefish)||
 |↳ [Iceshrimp](https://iceshrimp.dev/)|TypeScript|[Forgejo (self-hosted)](https://iceshrimp.dev/iceshrimp/iceshrimp)||
