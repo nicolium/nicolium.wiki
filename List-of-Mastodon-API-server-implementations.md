@@ -15,6 +15,7 @@ The goal of the list is to be useful for Mastodon client developers like me, who
 |[**Mastodon**](https://joinmastodon.org/)|Ruby|[GitHub](https://github.com/mastodon/mastodon)|[🔗](https://docs.joinmastodon.org/client/)|
 |↳ [Fedibird](https://scrapbox.io/fedibird/)|Ruby|[GitHub](https://github.com/fedibird/mastodon/tree/fedibird)||
 |↳ [glitch-soc](https://glitch-soc.github.io/docs)|Ruby|[GitHub](https://github.com/glitch-soc/mastodon/)||
+|↳ ↳ [Chuckya](https://github.com/TheEssem/mastodon)|Ruby|[GitHub](https://github.com/TheEssem/mastodon/)||
 |↳ [Hometown](https://github.com/hometown-fork/hometown)|Ruby|[GitHub](https://github.com/hometown-fork/hometown)||
 |↳ [Kmyblue](https://github.com/kmycode/mastodon)|Ruby|[GitHub](https://github.com/kmycode/mastodon)|[🔗](https://github.com/kmycode/mastodon/wiki#kmyblue%E7%8B%AC%E8%87%AA%E5%AE%9F%E8%A3%85apifedibird%E4%BA%92%E6%8F%9B%E5%90%AB%E3%82%80)|
 |[Ditto](https://soapbox.pub/ditto/)|TypeScript|[GitLab](https://gitlab.com/soapbox-pub/ditto)|[🔗](https://docs.soapbox.pub/ditto/api)|
