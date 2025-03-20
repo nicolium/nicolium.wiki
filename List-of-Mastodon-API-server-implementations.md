@@ -33,7 +33,7 @@ The goal of the list is to be useful for Mastodon client developers like me, who
 |[Pleroma](https://pleroma.social/)|Elixir|[GitLab (self-hosted)](https://git.pleroma.social/pleroma/pleroma)|[🔗](https://docs.pleroma.social/backend/development/API/differences_in_mastoapi_responses/) [🔗](https://docs.pleroma.social/backend/development/API/pleroma_api/)|
 |↳ [Akkoma](https://akkoma.social/)|Elixir|[Forgejo (self-hosted)](https://akkoma.dev/AkkomaGang/akkoma)|[🔗](https://docs.akkoma.dev/stable/development/API/differences_in_mastoapi_responses/) [🔗](https://docs.akkoma.dev/stable/development/API/akkoma_api/)|
 |↳ [pl](https://github.com/mkljczk/pl)|Elixir|[GitHub](https://github.com/mkljczk/pl)|[🔗](https://github.com/mkljczk/pl/blob/fork/docs/development/API/differences_in_mastoapi_responses.md) [🔗](https://github.com/mkljczk/pl/blob/fork/docs/development/API/pleroma_api.md)|
-|↳ [Rebased](https://soapbox.pub/)|Elixir|[GitLab]()||
+|↳ [Rebased](https://soapbox.pub/)|Elixir|[GitLab](https://gitlab.com/soapbox-pub/rebased/)||
 |[Sharkey](https://docs.joinsharkey.org)|TypeScript|[GitLab (self-hosted)](https://activitypub.software/TransFem-org/Sharkey)||
 |[SkyBridge](https://github.com/videah/SkyBridge)|Dart|[GitHub](https://github.com/videah/SkyBridge)||
 |[snac2](https://codeberg.org/grunfink/snac2)|C|[Codeberg](https://codeberg.org/grunfink/snac2)||
